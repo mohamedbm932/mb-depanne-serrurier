@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',function(){var callBtns=document.querySelectorAll('a[href^="tel:"]');callBtns.forEach(function(b){b.addEventListener('click',function(){try{if(window.gtag)gtag('event','conversion',{'send_to':'AW-CONVERSION_ID/label'});}catch(e){}});});});
